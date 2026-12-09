@@ -1,0 +1,19 @@
+version: v1.36.8
+platform: linux/amd64
+bin_mirror_base: https://dl.k8s.io/release
+binaries:
+  - name: kubectl
+    url: https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubectl
+    sha512: c98e9458306dfff7a1afa2f5b6a8f17d0ebf5c4c3c646991c02eb0f152593d723ab8aa7c6ee29a66f40a5044e02e5a9c967af16d94b9cd401f3f27a094ab1582
+  - name: kubeadm
+    url: https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubeadm
+    sha512: 02eee765d64d9a04090d953f175c52942a66affc95338f0564fc6e2b0a438c5eb4f1b4c23fe087e5795049898b0452ded44ee05d2f319a31ea26f0f8cdd04c95
+  - name: kubectl-convert
+    url: https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubectl-convert
+    sha512: f86a103265f7c5a271c82cd88268e39d27c9569a945ca22c736e4a68819ae9a885899f751284f895f0f64fd9a7f80f3ebfd559b09aa988007395217f5eeac474
+  - name: kubelet
+    url: https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kubelet
+    sha512: 825a79b48bdd26b7b1bd1ddd71b2a4153d1265224cb4a90f4b4f279d7e9ce0eb7e5172dcfa2197db0244d2b69f294f4e9a46f252d6cfaad4ea0ae5539adcf779
+  - name: kube-proxy
+    url: https://dl.k8s.io/release/v1.36.8/bin/linux/amd64/kube-proxy
+    sha512: a17cd4318c1f6929eda13de56ba2f8ef3a26219e05fb88ea1a05e757124c6764fc77a2693fd3ec1576b31e503924df3b6b19c6f7c0559b1cf63ddd8ae5b6fea5
